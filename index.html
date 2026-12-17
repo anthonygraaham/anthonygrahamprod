@@ -135,7 +135,7 @@ h1,h2,h3{font-family:var(--display);font-weight:400;text-transform:uppercase;mar
 .ch{font:700 11px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--ice);background:transparent;border:1px solid var(--line);padding:9px 13px;cursor:pointer;display:inline-flex;gap:8px}
 .ch:hover{border-color:var(--ice)}
 .ch[aria-pressed=true]{background:var(--ice);color:var(--navy);border-color:var(--ice)}
-.ch em{font-style:normal;color:var(--coral)}.ch[aria-pressed=true] em{color:var(--cobalt)}
+.ch em{display:none}.ch[aria-pressed=true] em{color:var(--cobalt)}
 .ch.z{color:var(--ice-dim);border-style:dashed}.ch.z[aria-pressed=true]{color:var(--navy)}
 .ch:focus-visible{outline:2px solid var(--coral);outline-offset:3px}
 .vide{padding:34px 0;border-bottom:1px solid var(--line);color:var(--ice-dim)}
@@ -279,7 +279,7 @@ var D={
  hp:{en:'Cold R&B, boom bap, trap, melodic. Night-time beats for artists chasing a Canadian mood, Toronto in winter.',fr:"R&B froid, boom bap, trap, mélodique. Des prods de nuit pour artistes qui cherchent une ambiance canadienne, Toronto en hiver."},
  listen:{en:'Listen to the beats',fr:'Écouter les prods'},
  beats:{en:'The beats',fr:'Les prods'},
- beatsLab:{en:'{n} beats · 78 s previews',fr:'{n} beats · extraits de 78 s'},
+ beatsLab:{en:'78 s previews',fr:'extraits de 78 s'},
  filt:{en:'Filter by category',fr:'Filtrer par catégorie'},
  phoneA:{en:'Reel preview of the current beat',fr:'Aperçu du reel du beat en cours'},
  palT:{en:'The Grenoble collective at the center of my career. The beats are born between the studio, the stage and late DJ sets.',fr:'Le collectif grenoblois au centre de ma carrière. Les prods naissent entre le studio, la scène et les nuits de set.'},
