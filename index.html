@@ -460,7 +460,8 @@ function load(i){
   var v=document.getElementById('pv');setPv(i);
   var p=document.getElementById('pv').play();if(p&&p.catch)p.catch(function(){});
 }
-function pick(i){if(i===cur){toggle();return}load(i);var p=au.play();if(p&&p.catch)p.catch(function(){mark()})}
+function gc(p,ti){try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:p,title:ti||p,event:true})}catch(e){}}
+function pick(i){if(i===cur){toggle();return}gc('ecoute-'+T[i].id,'Écoute : '+T[i].n);load(i);var p=au.play();if(p&&p.catch)p.catch(function(){mark()})}
 function toggle(){if(cur<0){pick(0);return}if(au.paused){var p=au.play();if(p&&p.catch)p.catch(function(){})}else au.pause()}
 function step(d){pick((Math.max(cur,0)+d+T.length)%T.length)}
 au.addEventListener('play',mark);au.addEventListener('pause',mark);au.addEventListener('timeupdate',prog);au.addEventListener('loadedmetadata',prog);
@@ -525,7 +526,11 @@ function applyLang(){
 }
 document.querySelectorAll('.lg button').forEach(function(b){b.addEventListener('click',function(){lang=b.dataset.l;try{localStorage.setItem('ag-lang',lang)}catch(e){}applyLang()})});
 applyLang();
-
+document.addEventListener('click',function(e){var el=e.target.closest?e.target.closest('.by,.cta a,.btn'):null;if(!el)return;
+  var r=el.closest('.trk');
+  if(r&&el.classList.contains('by')){for(var i=0;i<T.length;i++)if(T[i].el===r){var k=[].indexOf.call(r.querySelectorAll('.by'),el);gc('achat-'+T[i].id+'-'+(['mp3','wav','stems','exclu'][k]||k),'Clic acheter : '+T[i].n);break}return}
+  var h=el.getAttribute('href')||'';if(h.indexOf('instagram')>-1||h.indexOf('ig.me')>-1)gc('contact-instagram','Clic Instagram');else if(h.indexOf('mailto:')===0)gc('contact-mail','Clic mail')});
 </script>
+<script data-goatcounter="https://anthonygraham.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 
 </body></html>
