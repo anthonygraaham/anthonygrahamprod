@@ -11,7 +11,7 @@
 <meta name="theme-color" content="#02081F">
 </head><body>
 
-<meta name="claude:search" content="Beat store and listening site for Anthony Graham, beatmaker and producer from Grenoble, France (Pretty Palace collective), gold-certified for Dinos, Hiver à Paris. Four beats to play with player, waveform and video preview: cold R&B, boom bap, trap, melodic. Cobalt night look with film grain. Type beat portfolio, licenses on request.">
+<meta name="claude:search" content="Beat store and listening site for Anthony Graham, beatmaker and producer from Grenoble, France (Pretty Palace collective), gold-certified for Dinos, Hiver à Paris. Beats to play with player, waveform and video preview: cold R&B, boom bap, trap, melodic. Cobalt night look with film grain. Type beat portfolio, licenses on request.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <style>
 @font-face{font-family:"Anton";src:url(fonts/anton-latin-400-normal.woff2) format("woff2");font-display:swap}
@@ -190,6 +190,46 @@ h1,h2,h3{font-family:var(--display);font-weight:400;text-transform:uppercase;mar
   .tm.d{display:none}
 }
 @media (prefers-reduced-motion:reduce){.tick div,.go i{animation:none}html{scroll-behavior:auto}}
+
+/* TOP 3 */
+.t3{padding-block:72px 8px}
+.t3g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.tc{position:relative;border:1px solid var(--line);background:var(--navy-2);display:flex;flex-direction:column;transition:border-color .2s}
+.tc:hover{border-color:var(--ice-dim)}.tc.on{border-color:var(--coral)}
+.tv{position:relative;aspect-ratio:3/4;overflow:hidden;background:var(--navy) center/cover;cursor:pointer}
+.tv video{width:100%;height:100%;object-fit:cover;display:block}
+.tv::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(2,8,31,.5) 0%,transparent 30%,transparent 70%,rgba(6,17,58,.9) 100%);pointer-events:none}
+.rk{position:absolute;left:14px;top:6px;z-index:1;font-family:var(--display);font-size:clamp(64px,7.4vw,104px);line-height:1;color:transparent;-webkit-text-stroke:2px var(--coral)}
+.tc.on .rk{color:var(--coral)}
+.ti{padding:14px 18px 18px;display:grid;gap:8px}
+.ti h3{font-size:clamp(34px,3.8vw,50px)}
+.tb{display:flex;gap:8px;margin-top:6px;flex-wrap:wrap}
+.tp{flex:1;font:700 11px var(--mono);letter-spacing:.18em;text-transform:uppercase;background:var(--cobalt);color:var(--ice);border:0;padding:12px;cursor:pointer;display:inline-flex;gap:8px;justify-content:center;align-items:center}
+.tp svg{width:12px;height:12px;fill:currentColor}.tp .ps{display:none}.tc.pl .tp .pl{display:none}.tc.pl .tp .ps{display:inline}
+.tp:hover{background:var(--ice);color:var(--navy)}.tp:focus-visible{outline:2px solid var(--coral);outline-offset:3px}
+@media (max-width:860px){.t3g{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:-16px;padding-inline:16px;scrollbar-width:none}.t3g::-webkit-scrollbar{display:none}.tc{flex:0 0 78%;scroll-snap-align:start}}
+
+/* ILS POSENT */
+.pos{padding-block:40px 30px}
+.pg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:18px}
+.pg[hidden]{display:none}
+.pc{border:1px solid var(--line);background:var(--navy-2)}
+.pc .pv{aspect-ratio:9/16;background:var(--navy) center/cover}.pc video{width:100%;height:100%;object-fit:cover;display:block}
+.pc .pi{padding:12px 14px 14px}.pc h3{font-size:30px}.pc p{margin:4px 0 10px;color:var(--ice-dim);font-size:12px}
+.cta{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:34px;align-items:center;border:1px dashed var(--coral);padding:clamp(22px,4vw,46px);background:radial-gradient(120% 140% at 100% 0%,rgba(22,84,255,.30),transparent 60%),var(--navy-2)}
+.cta h3{font-size:clamp(58px,9.5vw,128px);line-height:.86}
+.cta h3 span{display:block;color:var(--coral)}
+.cta p{color:var(--ice);max-width:44ch;margin:18px 0 0}
+.cta .ct{margin-top:24px}
+.bc{background:var(--coral);border-color:var(--coral);color:var(--navy)}.bc:hover{background:var(--ice);border-color:var(--ice)}
+.bo{background:transparent;border-color:var(--ice-dim);color:var(--ice)}.bo:hover{background:var(--ice);color:var(--navy)}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:0;border-top:1px solid var(--line)}
+.steps li{display:grid;grid-template-columns:62px minmax(0,1fr);gap:4px 14px;padding:16px 0;border-bottom:1px solid var(--line)}
+.steps b{grid-row:span 2;font-family:var(--display);font-weight:400;font-size:44px;line-height:1;color:var(--cobalt)}
+.steps strong{font-family:var(--display);font-weight:400;font-size:24px;text-transform:uppercase;line-height:1.05}
+.steps span{color:var(--ice-dim);font-size:12.5px}
+@media (max-width:860px){.cta{grid-template-columns:minmax(0,1fr)}.pg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (prefers-reduced-motion:reduce){.tv video{display:none}}
 </style>
 
 <header class="hero wrap">
@@ -207,6 +247,11 @@ h1,h2,h3{font-family:var(--display);font-weight:400;text-transform:uppercase;mar
 <div class="tick" aria-hidden="true"><div id="tk"></div></div>
 
 <main>
+<section class="t3 wrap" id="top"><div class="in">
+  <div class="head"><h2 data-i="topH"></h2><span class="lab" data-i="topLab"></span></div>
+  <div class="t3g" id="t3g"></div>
+</div></section>
+
 <section class="rec wrap" id="record"><div class="in">
   <div class="head"><h2 data-i="recH"></h2><span class="lab" data-i="recLab"></span></div>
   <div class="rg">
@@ -231,6 +276,26 @@ h1,h2,h3{font-family:var(--display);font-weight:400;text-transform:uppercase;mar
       <div class="fr"><video id="pv" muted loop playsinline preload="auto" aria-hidden="true"></video></div>
       <div class="cap"><span class="lab" id="pc">Reel</span><span class="lab">9:16</span></div>
     </aside>
+  </div>
+</div></section>
+
+<section class="pos wrap" id="pose"><div class="in">
+  <div class="head"><h2 data-i="posH"></h2><span class="lab" data-i="posLab"></span></div>
+  <div class="pg" id="pg" hidden></div>
+  <div class="cta">
+    <div>
+      <h3 id="ctaH"></h3>
+      <p data-i="ctaP"></p>
+      <div class="ct">
+        <a class="btn bc" href="https://ig.me/m/anthonygraaham" target="_blank" rel="noopener" data-i="ctaIg"></a>
+        <a class="btn bo" href="mailto:anthonyprettypalace@gmail.com?subject=Je%20pose%20sur%20ta%20prod" data-i="ctaMl"></a>
+      </div>
+    </div>
+    <ol class="steps">
+      <li><b>01</b><strong data-i="s1"></strong><span data-i="s1p"></span></li>
+      <li><b>02</b><strong data-i="s2"></strong><span data-i="s2p"></span></li>
+      <li><b>03</b><strong data-i="s3"></strong><span data-i="s3p"></span></li>
+    </ol>
   </div>
 </div></section>
 
@@ -268,6 +333,16 @@ h1,h2,h3{font-family:var(--display);font-weight:400;text-transform:uppercase;mar
 
 <script>
 var D={
+ topH:{en:'Top 3 right now',fr:'Top 3 du moment'},topLab:{en:"Anthony's picks",fr:"La sélection d'Anthony"},
+ tPlay:{en:'Play',fr:'Écouter'},
+ posH:{en:'Artists on my beats',fr:'Ils posent sur mes prods'},posLab:{en:'Your video could be next',fr:'Ta vidéo peut être la prochaine'},
+ ctaH:{en:'Your verse<span>here</span>',fr:'Ton couplet<span>ici</span>'},
+ ctaP:{en:'Recording on one of my beats? Send me the video. The best ones get featured here and on my Instagram.',fr:"Tu poses sur une de mes prods ? Envoie-moi la vidéo. Les meilleures passent ici et sur mon Instagram."},
+ ctaIg:{en:'Send by Instagram DM',fr:'Envoyer en DM Instagram'},ctaMl:{en:'Send by e-mail',fr:'Envoyer par mail'},
+ s1:{en:'Pick a beat',fr:'Choisis une prod'},s1p:{en:'Listen to the previews and grab your license.',fr:'Écoute les extraits et prends ta licence.'},
+ s2:{en:'Record and film yourself',fr:'Pose et filme-toi'},s2p:{en:'A phone video is enough: studio, car, rooftop.',fr:'Une vidéo au téléphone suffit : studio, voiture, rooftop.'},
+ s3:{en:'Send it to me',fr:'Envoie-la-moi'},s3p:{en:'By DM or e-mail, and tag @anthonygraaham.',fr:'En DM ou par mail, et tague @anthonygraaham.'},
+ onB:{en:'On ',fr:'Sur '},
  hg:{en:'Gold record · Dinos, Hiver à Paris',fr:"Disque d'or · Dinos, Hiver à Paris"},
  hy:{en:'8 years of beatmaking',fr:'8 ans de beatmaking'},
  recH:{en:'Track record',fr:'Palmarès'},recLab:{en:'Credits and milestones',fr:'Crédits et repères'},
@@ -401,6 +476,33 @@ document.getElementById('cp').onclick=function(){
   var no=function(){var r=document.createRange();r.selectNodeContents(mg);var q=getSelection();q.removeAllRanges();q.addRange(r);s.textContent=L(S.no)};
   try{navigator.clipboard.writeText(L(S.msg)).then(ok,no)}catch(e){no()}
 };
+// TOP 3 + ILS POSENT
+var TOP=['wunna','highway','boom-bap-grhm'];
+var POS=[]; // exemple : {a:'Nom artiste',s:'Titre',b:'wunna',v:'media/pos-titre.mp4',u:'https://...'}
+function idx(id){for(var i=0;i<T.length;i++)if(T[i].id===id)return i;return -1}
+function openLic(i){var t=T[i];if(t.el.hidden){var a=fl.querySelector('.ch[data-c=all]');if(a)a.click()}
+  t.pan.hidden=false;t.el.querySelector('.lk').setAttribute('aria-expanded','true');t.el.scrollIntoView({behavior:'smooth',block:'center'})}
+var TC=[],t3=document.getElementById('t3g'),RM=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+TOP.forEach(function(id,k){var i=idx(id);if(i<0)return;var t=T[i],c=document.createElement('article');c.className='tc';
+  c.innerHTML='<div class="tv" style="background-image:url(media/top-'+id+'.jpg)"><video muted loop playsinline preload="none" poster="media/top-'+id+'.jpg" aria-hidden="true"></video><span class="rk">0'+(k+1)+'</span></div>'+
+   '<div class="ti"><h3>'+t.n+'</h3><div class="meta"><span class="bpm">'+t.bpm+' BPM</span><span class="kk"></span></div>'+
+   '<div class="tb"><button class="tp" type="button"><svg class="pl" viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg><svg class="ps" viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg><span class="tl"></span></button><button class="lk" type="button"></button></div></div>';
+  var v=c.querySelector('video');v.muted=true;if(!RM)v.src='media/top-'+id+'.mp4';
+  c.querySelector('.tp').onclick=function(){pick(i)};c.querySelector('.tv').onclick=function(){pick(i)};
+  c.querySelector('.lk').onclick=function(){openLic(i)};
+  t3.appendChild(c);TC.push({c:c,i:i,t:t,v:v})});
+function markTop(){TC.forEach(function(o){o.c.classList.toggle('on',o.i===cur);o.c.classList.toggle('pl',o.i===cur&&!au.paused)})}
+au.addEventListener('play',markTop);au.addEventListener('pause',markTop);
+if('IntersectionObserver' in window&&!RM){var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){})}else v.pause()})},{threshold:.35});TC.forEach(function(o){io.observe(o.v)})}
+var pg=document.getElementById('pg');
+POS.forEach(function(x){var i=idx(x.b),c=document.createElement('article');c.className='pc';
+  c.innerHTML='<div class="pv"><video muted loop playsinline controls preload="metadata" src="'+x.v+'"></video></div><div class="pi"><h3>'+x.a+'</h3><p>'+x.s+'</p>'+(i>-1?'<button class="lk" type="button"></button>':'')+'</div>';
+  if(i>-1)c.querySelector('.lk').onclick=function(){pick(i)};x.c=c;pg.appendChild(c)});
+pg.hidden=!POS.length;
+function langX(){
+  TC.forEach(function(o){o.c.querySelector('.kk').textContent=L(o.t.k);o.c.querySelector('.tl').textContent=L(D.tPlay);o.c.querySelector('.lk').textContent=L(S.lk)});
+  POS.forEach(function(x){var b=x.c.querySelector('.lk');if(b)b.textContent=L(D.onB)+'« '+T[idx(x.b)].n+' »'});
+  document.getElementById('ctaH').innerHTML=L(D.ctaH)}
 function applyLang(){
   document.documentElement.lang=lang;
   document.querySelectorAll('[data-i]').forEach(function(e){e.textContent=L(D[e.dataset.i]).replace('{n}',T.length)});
@@ -416,7 +518,7 @@ function applyLang(){
   fl.querySelectorAll('.ch').forEach(function(b){b.firstChild.nodeValue=L(b._c[1])+' '});
   if(curCat&&!vd.hidden)vd.innerHTML=L(S.soon)(L(curCat[1]));
   if(!mg.hidden)mg.textContent=L(S.msg);
-  buildTk();
+  buildTk();langX();
   document.querySelectorAll('.lg button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===lang)});
 }
 document.querySelectorAll('.lg button').forEach(function(b){b.addEventListener('click',function(){lang=b.dataset.l;try{localStorage.setItem('ag-lang',lang)}catch(e){}applyLang()})});
